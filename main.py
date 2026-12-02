@@ -1,4 +1,4 @@
-# v2b PVS,TT,QS
+# v2b PVS/TT/QS
 import json,os,urllib.request as q
 E=os.environ['MAKEFUN_ENV_URL']
 def P(a,b):
